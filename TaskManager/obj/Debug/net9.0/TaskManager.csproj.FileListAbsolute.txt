@@ -1,0 +1,13 @@
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/bin/Debug/net9.0/TaskManager
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/bin/Debug/net9.0/TaskManager.dll
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/bin/Debug/net9.0/TaskManager.pdb
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.csproj.AssemblyReference.cache
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/Avalonia/resources
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.AssemblyInfoInputs.cache
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.AssemblyInfo.cs
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.csproj.CoreCompileInputs.cache
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.dll
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/refint/TaskManager.dll
+/Users/antonaleynichenko/Documents/Учёба/avalonia/TaskManager/obj/Debug/net9.0/TaskManager.pdb
